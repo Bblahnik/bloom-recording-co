@@ -3,3 +3,4 @@
 @media(max-width:900px){.site{margin:0 auto;min-height:100vh}main{padding:42px 40px}.footer{padding:22px 40px}.track-grid,.feature{gap:27px}.hero{padding-bottom:35px}}
 @media(max-width:620px){.nav{gap:28px}main{padding:32px 23px 44px}.hero{padding:4px 0 30px;text-align:left}.hero p:not(.eyebrow){font-size:17px}.feature,.track-grid{grid-template-columns:1fr;gap:25px}.feature-copy h3{font-size:30px}.section-head{align-items:flex-start}.record-grid{grid-template-columns:1fr 1fr;gap:16px}.record-card h2{font-size:22px}.record-card .artist{font-size:14px}.footer{padding:20px 23px;flex-wrap:wrap;gap:5px}.masthead a{width:100%}.track-art{max-width:480px}.track-grid h1{font-size:40px}.rule{margin-bottom:28px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+section[aria-labelledby="latest"] > .feature + .feature { margin-top: 32px; }
